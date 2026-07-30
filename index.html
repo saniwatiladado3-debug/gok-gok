@@ -1,1 +1,84 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Navigator SK Mawar</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📍 Navigator SK Mawar</h1>
+
+<p>Sistem Panduan Lokasi Sekolah</p>
+
+</header>
+
+<div class="container">
+
+<div class="menu">
+
+<h2>Pilih Destinasi</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Cari lokasi..."
+onkeyup="searchLocation()">
+
+<select id="destination">
+
+<option value="">-- Pilih Lokasi --</option>
+
+<option value="Pejabat">Pejabat</option>
+
+<option value="Bilik Guru">Bilik Guru</option>
+
+<option value="Perpustakaan">Perpustakaan</option>
+
+<option value="Makmal Komputer">Makmal Komputer</option>
+
+<option value="Surau">Surau</option>
+
+<option value="Kantin">Kantin</option>
+
+<option value="Dewan">Dewan</option>
+
+<option value="Padang">Padang</option>
+
+<option value="Tandas">Tandas</option>
+
+</select>
+
+<button onclick="showRoute()">
+Cari Laluan
+</button>
+
+</div>
+
+<div class="map">
+
+<img
+src="https://via.placeholder.com/700x500?text=Pelan+Sekolah"
+id="schoolMap">
+
+<div id="routeInfo">
+
+Sila pilih destinasi.
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
